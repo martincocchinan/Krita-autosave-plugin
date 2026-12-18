@@ -4,8 +4,8 @@ C:\Users\YOUR USER\AppData\Roaming\krita\pykrita
 
 STEP 2 — Inside that folder copy both files
 
-incremental_autosave.desktop
-incremental_autosave.py
+- incremental_autosave.desktop
+- incremental_autosave.py
 
 LAST STEP
 
